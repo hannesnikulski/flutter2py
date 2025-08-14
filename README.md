@@ -1,4 +1,4 @@
-# Laughing Falcon
+# flutter2py
 
 Converts Flutter API documentation into Python stubs with docstrings & type hints.
 
@@ -9,8 +9,8 @@ Converts Flutter API documentation into Python stubs with docstrings & type hint
 The generated code is intended as typed stubs or starting points. The methods themselves are not implemented.
 
 ## Requirements
-
-- Tested for Python 3.13
+Tested for 
+- `Python 3.13`
 - `beautifulsoup4==4.13.4`
 - `parsy==2.1`
 - `requests==2.32.4`
@@ -18,14 +18,13 @@ The generated code is intended as typed stubs or starting points. The methods th
 ## Installation
 
 ```bash
-pip install git+https://github.com/hannesnikulski/laughing-falcon.git
-pip install -r requirements.txt
+uv pip install git+https://github.com/hannesnikulski/flutter2py.git
 ```
 
 ## Quick Start
 
 ```python
-from laughing_falcon import FlutterClass, FlutterMixin, FlutterEnum
+from flutter2py import FlutterClass, FlutterMixin, FlutterEnum
 
 urls = [
     # Classes
