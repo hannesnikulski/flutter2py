@@ -1,7 +1,7 @@
 [project]
 name = "flutter2py"
 version = "0.1.0"
-description = "Add your description here"
+description = "flutter2py - Converts Flutter API documentation into Python class stubs with docstrings & type hints."
 requires-python = ">=3.13"
 dependencies = [
     "beautifulsoup4==4.13.4",
