@@ -1,0 +1,16 @@
+[project]
+name = "flutter2py"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4==4.13.4",
+    "certifi==2025.8.3",
+    "charset-normalizer==3.4.3",
+    "idna==3.10",
+    "parsy==2.1",
+    "requests==2.32.4",
+    "soupsieve==2.7",
+    "typing-extensions==4.14.1",
+    "urllib3==2.5.0",
+]
