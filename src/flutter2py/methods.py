@@ -228,7 +228,7 @@ class FlutterOperator(FlutterInstanceMethod):
         ">>": "__rshift__",
         "<<": "__lshift__",
 
-        # Notes: Darts '>>>' does not have an equivalent in Python dunder method.
+        # Notes: Darts '>>>' does not have an equivalent Python dunder method.
     }
 
     @property
